@@ -5,6 +5,7 @@ import { GeistMono } from "geist/font/mono"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { Suspense } from "react"
+import { MainNavigation } from "@/components/main-navigation"
 
 export const metadata: Metadata = {
   title: "Flores de Amor - Para Francesca ❤️",
@@ -21,6 +22,7 @@ export default function RootLayout({
     <html lang="es">
       <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
         <Suspense>
+          <MainNavigation />
           {children}
           <Analytics />
         </Suspense>
